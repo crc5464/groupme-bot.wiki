@@ -8,3 +8,4 @@
 * Decoders for the tower status number 
 * Work on being able to get league matches by a new command
 * Implement a scheduler where the bot will execute commands after a certain amount of time
+* Implement a weather module where you can command the bot to get the weather from your current location
