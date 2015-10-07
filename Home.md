@@ -2,6 +2,7 @@
 * Add a setup.py to place path to groupme-bot in the environment which can be read by the bot
 * Change all references of '..' in relation to paths in the code to this new environment variable
 * Change admin list to read from text file in assets
+* Change admin list to use user id instead of the name
 * Completely re-write stats.py
 * Encapsulate dota.py into a class structure where each instance is a full match
 * Save data for all players in the match instead of just requesting player
